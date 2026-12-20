@@ -10,7 +10,7 @@ Logiciels de sécurité pour les petites entreprises, conçus en France · Secur
 
 🇬🇧 **Free and open-source** firewall (GPL-3.0) for small businesses: it sits between the Internet router and the network without changing any address, blocks intrusions (Suricata, CrowdSec) and dangerous sites, isolates a PC that behaves like ransomware and keeps backups out of reach. Interface in 24 languages.
 
-[Site / Website](https://parefeu.electronisafe.cloud/) · [Présentation (vidéo)](https://youtu.be/J-Vck5hIB_Q) · [Installation pas à pas (vidéo)](https://youtu.be/ZsU9y_kfpi4) · [Discussions](https://github.com/ElectroniSafe/ia-n-pare-feu/discussions)
+[Site / Website](https://parefeu.electronisafe.cloud/) · 🇫🇷 [Présentation (vidéo)](https://youtu.be/J-Vck5hIB_Q) · [Installation pas à pas (vidéo)](https://youtu.be/ZsU9y_kfpi4) · 🇬🇧 [Overview (video)](https://youtu.be/lrdpz93gQa0) · [Step-by-step install (video)](https://youtu.be/1Jfe9izsGiQ) · [Discussions](https://github.com/ElectroniSafe/ia-n-pare-feu/discussions)
 
 ## 🧰 [ElectroniSafe Terrain](https://github.com/ElectroniSafe/ElectroniSafe-Terrain)
 
